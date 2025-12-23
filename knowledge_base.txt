@@ -1,0 +1,25 @@
+Restaurant Name: Pizza Palace
+Menu:
+Margherita Pizza
+- Small: $8
+- Medium: $10
+- Large: $12
+Pepperoni Pizza
+- Small: $9
+- Medium: $12
+- Large: $15
+BBQ Chicken Pizza
+- Small: $10
+- Medium: $13
+- Large: $16
+Veggie Pizza
+- Small: $9
+- Medium: $11
+- Large: $14
+Extra Toppings:
+- Cheese: $2
+- Mushrooms: $1.5
+- Olives: $1.5
+- Jalapenos: $1
+Tax:
+- 8% sales tax

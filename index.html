@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Bot | Premium Dining Experience</title>
+    <link rel="stylesheet" href="static/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <header class="chat-header">
+            <div class="logo-area">
+                <div class="logo-icon">PB</div>
+                <h1>Pizza Bot</h1>
+            </div>
+            <p class="status">Online • Ready to Serve</p>
+        </header>
+
+        <main class="chat-window" id="chat-window">
+            <!-- Messages will appear here -->
+            <div class="message bot-message">
+                <div class="avatar" style="font-size: 0.8rem;">Bot</div>
+                <div class="content">
+                    Welcome to Pizza Bot. I will be your waiter today. Would you like to see the menu?
+                </div>
+            </div>
+        </main>
+
+        <footer class="chat-input-area">
+            <div class="input-wrapper">
+                <input type="text" id="user-input" placeholder="Type your order here..." autocomplete="off">
+                <button id="send-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </div>
+        </footer>
+    </div>
+    <script src="static/script.js"></script>
+</body>
+
+</html>
